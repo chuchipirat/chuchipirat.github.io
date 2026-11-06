@@ -66,6 +66,27 @@ Wöchentlicher Aufräum-Job, der veraltete Daten aus verschiedenen Tabellen entf
 | Fehlgeschlagene/abgebrochene Spenden | 90 Tage |
 | Abgelaufene Systemmeldungen | 30 Tage nach Ablauf |
 
+### cron-receipt-retention
+
+Läuft täglich um 01:30 UTC und kümmert sich um die [Aufbewahrung der Belege](/docs/event/expensetracking#wie-lange-bleiben-belege-gespeichert) in der Abrechnung:
+
+- **Erinnerung:** 30 Tage vor dem Löschdatum erhalten die zuständigen Köch\*innen eine E-Mail. Sie geht nur genau an diesem Tag raus: Fällt der Job an dem Tag aus, wird sie nicht nachgeholt. Jede E-Mail steht einzeln im Mail-Log.
+- **Löschen:** Ein Jahr nach Anlassende löscht der Job die Belegdateien und entfernt sie von den Ausgaben. Die Ausgaben bleiben erhalten. Ein verpasster Lauf wird beim nächsten nachgeholt.
+
+Die Details des Jobs zeigen:
+
+| Feld | Bedeutung |
+|---|---|
+| `requested` | Fällige Belege |
+| `removed` | Tatsächlich gelöschte Dateien |
+| `clearedExpenses` | Ausgaben, bei denen der Beleg entfernt wurde |
+| `remindedEvents` | Anlässe, für die Erinnerungen verschickt wurden |
+| `emailsSent` | Versendete E-Mails |
+| `errors` | Fehler einzelner E-Mails oder Blöcke; der Job läuft trotzdem weiter und meldet sie an Sentry |
+
+{: .warning }
+Wird der Job am selben Tag nochmals manuell gestartet, gehen fällige Erinnerungen ein zweites Mal raus.
+
 ## Übersicht
 
 Die Tabelle zeigt alle Job-Ausführungen mit folgenden Spalten:
@@ -82,4 +103,4 @@ Die Tabelle zeigt alle Job-Ausführungen mit folgenden Spalten:
 
 ## Jobs manuell ausführen
 
-Über die Buttons `Cron-Daily-Digest`, `Cron-Support-User-Cleanup` und `Cron-Event-Review-Email` oberhalb der Tabelle kannst du einen Job manuell starten. Das ist nützlich, wenn ein Job fehlgeschlagen ist und erneut ausgeführt werden soll.
+Über die Buttons `cron-daily-digest`, `cron-support-user-cleanup`, `cron-event-review-email`, `cron-housekeeping` und `cron-receipt-retention` oberhalb der Tabelle kannst du einen Job manuell starten. Das ist nützlich, wenn ein Job fehlgeschlagen ist und erneut ausgeführt werden soll.

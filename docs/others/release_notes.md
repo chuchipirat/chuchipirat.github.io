@@ -22,6 +22,31 @@ permalink: release_notes
 
 Hier findest du alle Änderungen am chuchipirat. Die neueste Version steht zuoberst.
 
+## 2.1.0 — xx.11.2026
+
+Mit diesem Release bekommt der chuchipirat eine Abrechnung: Budgets, Ausgaben und Belege eures Anlasses an einem Ort, bis zur fertigen Abrechnung für die Kasse.
+
+### Neue Funktion
+
+- **Abrechnung:** Im neuen Tab «Abrechnung» legt ihr Budgets an, erfasst Ausgaben mit Belegen und seht jederzeit, wie viel noch übrig ist, inklusive Hochrechnung bis Anlassende. Alle Köch\*innen arbeiten gleichzeitig daran, Änderungen erscheinen sofort bei allen. 💸
+- **Wer hat bezahlt?** Bei jeder Ausgabe haltet ihr fest, wer bezahlt hat, und seht in der Übersicht, wem ihr wie viel zurückzahlen müsst.
+- **Auswertung:** Kennzahlen pro Person, pro Tag und pro Mahlzeit, der Verlauf der Ausgaben und die Verteilung auf die Budgets.
+- **Abrechnung als PDF:** Mit einem Klick entsteht eine Abrechnung mit allen Ausgaben und Belegen, auf Wunsch mit Leerseiten zum Aufkleben von Papierquittungen.
+- **Export:** Alle Ausgaben als Tabelle für Excel (CSV) oder zusammen mit allen Belegen als ZIP.
+- **Zahlungsangaben im Profil:** Hinterlege Adresse und IBAN einmal, sie erscheinen dann direkt in deiner Abrechnung.
+- **Belege werden ein Jahr nach Anlassende gelöscht:** 30 Tage vorher bekommt ihr eine E-Mail, damit ihr sie vorher sichern könnt. Die Ausgaben selbst bleiben erhalten.
+- Die Abrechnung wird mit einer Spende für den Anlass freigeschaltet. Vorher zeigt eine Vorschau, was euch erwartet.
+
+### Verbesserungen
+
+**Allgemein**
+
+- Bestätigungen zum Löschen sind rot markiert, und der Fokus liegt auf «Abbrechen». So löschst du nichts mehr aus Versehen mit Enter.
+
+**Anlässe**
+
+- Beim Löschen eines Anlasses sagt der Dialog, dass auch die Ausgaben und Belege der Abrechnung gelöscht werden.
+
 ## 2.0.7 — xx.09.2026
 
 In diesem Update haben wir vor allem Fehler behoben, die zu Abstürzen, unklaren Meldungen oder stillen Fehlschlägen geführt haben. Wenn die Internetverbindung kurz weg ist, sagt dir die App jetzt an mehr Stellen, was los ist, statt einfach nichts zu tun.

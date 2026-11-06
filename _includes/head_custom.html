@@ -1,21 +1,60 @@
 <script>
-  ;(function () {
-    var saved = localStorage.getItem("jtd-theme")
+  /*
+   * Gespeichertes Farbschema vor dem Rendern anwenden, damit die Seite nicht
+   * hell aufblitzt. compress_html entfernt Zeilenumbrueche, darum Semikolons.
+   */
+  (function () {
+    var saved = localStorage.getItem("jtd-theme");
     if (saved === "dark") {
-      var link = document.querySelector('[rel="stylesheet"]')
+      var link = document.querySelector('[rel="stylesheet"]');
       if (link) {
         link.setAttribute(
           "href",
           link
             .getAttribute("href")
             .replace(/just-the-docs-\w+/, "just-the-docs-dark")
-        )
+        );
       }
     }
-  })()
+  })();
 </script>
 <script
   defer
   src="https://umami.chuchipirat.ch/script.js"
   data-website-id="5b0883d6-36d8-40f1-98e3-ed779dd995eb"
 ></script>
+<script>
+  /*
+   * Screenshots sind Retina-Aufnahmen (doppelte Pixeldichte). Damit sie in
+   * Originalgroesse wie in der App erscheinen, wird jedes Inhaltsbild auf die
+   * halbe Pixelbreite begrenzt. Bilder mit explizitem width-Attribut bleiben
+   * unveraendert. compress_html entfernt Zeilenumbrueche, darum Semikolons
+   * setzen und keine Zeilenkommentare verwenden.
+   */
+  (function () {
+    function fitRetina(img) {
+      if (img.hasAttribute("width") || !img.naturalWidth) return;
+      img.style.width = img.naturalWidth / 2 + "px";
+    }
+    function onLoad(e) {
+      fitRetina(e.target);
+    }
+    document.addEventListener("DOMContentLoaded", function () {
+      var images = document.querySelectorAll(".main-content img");
+      for (var i = 0; i < images.length; i++) {
+        if (images[i].complete) {
+          fitRetina(images[i]);
+        } else {
+          images[i].addEventListener("load", onLoad);
+        }
+      }
+    });
+    /* Fallback: Bilder, deren load-Event vor dem Listener feuerte. */
+    window.addEventListener("load", function () {
+      var images = document.querySelectorAll(".main-content img");
+      for (var i = 0; i < images.length; i++) {
+        if (!images[i].style.width) fitRetina(images[i]);
+      }
+    });
+  })();
+</script>

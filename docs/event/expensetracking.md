@@ -25,7 +25,7 @@ Die Abrechnung hilft deiner Küchencrew, alle Ausgaben eines Anlasses zentral zu
 {: .important-title }
 > Wieso muss ich für diese Funktionalität zahlen?
 >
-> chuchipirat wird auf Spendenbasis betrieben – unser Ziel ist es, die App so lange wie möglich so zu finanzieren. Die Grundfunktionen zur Planung eures Anlasses bleiben deshalb kostenlos. Einige Zusatzfunktionen wie die Abrechnung sind für die eigentliche Planung nicht zwingend nötig, verursachen aber laufende Kosten im Betrieb. Mit deiner Spende hilfst du mit, diese Kosten zu decken, und schaltest gleichzeitig solche Zusatzfunktionen frei. Mehr dazu, wo genau Kosten entstehen, findest du unter [Kosten & Transparenz]({% link docs/others/cost_transparency.md %}). {::comment}[[cost_transparency]]{:/comment}
+> Der chuchipirat wird auf Spendenbasis betrieben – unser Ziel ist es, die App so lange wie möglich so zu finanzieren. Die Grundfunktionen zur Planung eures Anlasses bleiben deshalb kostenlos. Einige Zusatzfunktionen wie die Abrechnung sind für die eigentliche Planung nicht zwingend nötig, verursachen aber laufende Kosten im Betrieb. Mit deiner Spende hilfst du mit, diese Kosten zu decken, und schaltest gleichzeitig solche Zusatzfunktionen frei. Mehr dazu, wo genau Kosten entstehen, findest du unter [Kosten & Transparenz]({% link docs/others/cost_transparency.md %}). {::comment}[[cost_transparency]]{:/comment}
 
 ## Abrechnung freischalten
 
@@ -40,7 +40,8 @@ Oben in der Abrechnung wechselst du zwischen drei Ansichten:
 - **Ausgaben**: alle erfassten Ausgaben, nach Budget gruppiert.
 - **Auswertung**: Kennzahlen und Diagramme zu euren Ausgaben.
 
-<!-- 📸 SCREENSHOT: Abrechnung, Ansicht «Übersicht» mit zwei, drei Budget-Karten und dem Umschalter Übersicht/Ausgaben/Auswertung → /docs/event/images/expensetracking_overview.png -->
+![Übersicht Budgets](/docs/event/images/expense_tracking_budgets_overview.png)
+
 
 ## Budgets
 
@@ -52,11 +53,12 @@ Mit Budgets teilst du das Geld für den Anlass in Töpfe auf, zum Beispiel «Ess
 2. Gib dem Budget einen **Namen** und wähle ein **Icon**. Das Icon hilft dir, das Budget in Listen schnell wiederzuerkennen.
 3. Wähle den **Typ**:
    - **Fixbetrag**: Ein fester Betrag für den ganzen Anlass, z.B. CHF 300 für das Motto.
-   - **Pro Person & Tag**: Ein Ansatz pro Person und Tag, z.B. CHF 9.50 fürs Essen. chuchipirat rechnet daraus den Betrag für den ganzen Anlass aus: Ansatz × Anzahl Teilnehmende × Anzahl Anlasstage.
-4. Gib den **Betrag** und die **Währung** ein.
-5. Klicke auf `Speichern`.
+   - **Pro Person & Tag**: Ein Ansatz pro Person und Tag, z.B. CHF 9.50 fürs Essen. Der chuchipirat rechnet daraus den Betrag für den ganzen Anlass aus: Ansatz × Anzahl Teilnehmende × Anzahl Anlasstage.
+1. Gib den **Betrag** und die **Währung** ein.
+2. Klicke auf `Speichern`.
 
-<!-- 📸 SCREENSHOT: Dialog «Neues Budget» mit Name, Icon, Typ, Betrag und Währung → /docs/event/images/expensetracking_budget_dialog.png -->
+![Neues Budget Anlegen](/docs/event/images/expensetracking_budget_dialog.png)
+
 
 {: .highlight }
 Ein Budget «Pro Person & Tag» passt sich automatisch an: Kommen in der [Gruppenkonfiguration]({% link docs/event/groupconfiguration.md %}) {::comment}[[groupconfiguration]]{:/comment} Teilnehmende dazu oder ändern sich die Daten des Anlasses, wird der Betrag neu berechnet.
@@ -84,7 +86,7 @@ Beispiel: Ein Anlass dauert 7 Tage, heute ist Tag 3. Vor dem Anlass habt ihr CHF
 
 Liegt die Hochrechnung über dem Betrag des Budgets, erscheint der Hinweis **«Voraussichtlich über Budget»**. Dann lohnt es sich, die nächsten Einkäufe etwas genauer anzuschauen.
 
-<!-- 📸 SCREENSHOT: Budget-Karte während des Anlasses mit Hochrechnung und Hinweis «Voraussichtlich über Budget» → /docs/event/images/expensetracking_projection.png -->
+![Hochrechnung der Ausgaben](/docs/event/images/expensetracking_projection.png)
 
 {: .note }
 Die Hochrechnung erscheint nur, solange der Anlass läuft, also ab dem ersten und bis vor dem letzten Anlasstag. Vorher gibt es noch nichts hochzurechnen, und am letzten Tag zählen die tatsächlichen Ausgaben.
@@ -111,7 +113,7 @@ Ein Budget, zu dem es noch Ausgaben gibt, lässt sich nicht löschen. So geht ke
 4. Füge, wenn du ihn schon hast, den **Beleg** hinzu (siehe unten).
 5. Klicke auf `Speichern`.
 
-<!-- 📸 SCREENSHOT: Dialog «Ausgabe» mit ausgefüllten Feldern, «Wer hat bezahlt?» und Beleg-Feld → /docs/event/images/expensetracking_expense_dialog.png -->
+![Dialog Ausagabe](/docs/event/images/expensetracking_expense_dialog.png)
 
 ### Wer hat bezahlt?
 
@@ -141,7 +143,7 @@ Belege werden **ein Jahr nach Anlassende automatisch gelöscht**. Braucht ihr si
 
 In der Ansicht **Ausgaben** sind alle Ausgaben nach Budget gruppiert, die neuesten zuerst. Pro Budget steht die Summe, bei mehreren Währungen je Währung. Jede Zeile zeigt Bezeichnung, Betrag, Datum, den Kommentar und ob ein Beleg vorhanden ist. Über das Beleg-Symbol öffnest du den Beleg direkt aus der Liste.
 
-<!-- 📸 SCREENSHOT: Ansicht «Ausgaben» mit zwei Budget-Gruppen, einer Ausgabe mit und einer ohne Beleg → /docs/event/images/expensetracking_expense_list.png -->
+![Übersicht Ausgaben](/docs/event/images/expensetracking_expense_list.png)
 
 ### Ausgabe bearbeiten oder löschen
 
@@ -156,7 +158,7 @@ In der Ansicht **Übersicht** steht unter den Budgets, wie viel jede Person bish
 
 So weisst du jederzeit, wem ihr am Schluss wie viel zurückzahlen müsst. Damit die Rückerstattung einfach geht, kann jede Person ihre Adresse und IBAN in ihrem [Profil]({% link docs/user/profile.md %}#zahlungsangaben) {::comment}[[profile]]{:/comment} hinterlegen.
 
-<!-- 📸 SCREENSHOT: Abschnitt «Ausgegebene Beträge pro Person» mit einer aufgeklappten Person → /docs/event/images/expensetracking_per_person.png -->
+![Übersicht Ausgegebene Beträge pro Person](/docs/event/images/expensetracking_per_person.png)
 
 ## Gemeinsam an der Abrechnung arbeiten
 
@@ -168,7 +170,7 @@ In der Ansicht **Auswertung** siehst du auf einen Blick, wo ihr steht: wie viel 
 
 Alle Zahlen sind live: Erfasst jemand aus deiner Küchencrew eine Ausgabe oder ändert den Menüplan, passt sich die Auswertung sofort an.
 
-<!-- 📸 SCREENSHOT: Ansicht «Auswertung» am Computer mit Kennzahlen, Ausgabenverlauf und Verteilung nach Budget → /docs/event/images/expensetracking_evaluation.png -->
+![Übersicht Auswertung](/docs/event/images/expensetracking_evaluation.png)
 
 ### Budgets und Währung auswählen
 
@@ -195,7 +197,7 @@ Als Mahlzeit zählt jeder Tag und Mahlzeitentyp (z.B. Zmittag am Dienstag), bei 
 
 In der Kachel stehen die Mahlzeitentypen deines Menüplans als Knöpfe. Ein Zvieri oder Dessert kostet viel weniger als ein Znacht und drückt den Durchschnitt nach unten. Tippe deshalb auf die kleinen Mahlzeiten, um sie aus der Rechnung zu nehmen. Mindestens ein Mahlzeitentyp bleibt immer ausgewählt. Auch diese Auswahl wird pro Anlass auf deinem Gerät gespeichert.
 
-<!-- 📸 SCREENSHOT: Kachel «Ø pro Mahlzeit» mit einem abgewählten Mahlzeitentyp → /docs/event/images/expensetracking_meal_average.png -->
+![Kachel Ø pro Mahlzeit](/docs/event/images/expensetracking_meal_average.png)
 
 {: .highlight }
 Für einen aussagekräftigen Wert pro Mahlzeit wählst du oben am besten nur die Budgets fürs Essen aus. Sonst zählen auch Ausgaben für Material oder Motto mit.
@@ -228,3 +230,124 @@ Die Liste zeigt die fünf grössten Ausgaben der Auswahl. Tippst du auf eine Zei
 ### Fehlende Belege
 
 Fehlen bei Ausgaben noch Belege, steht ganz oben ein Hinweis, z.B. «2 Ausgaben ohne Beleg». Dieser Hinweis zählt immer **alle** Budgets und Währungen, unabhängig von deiner Auswahl, denn für die Abrechnung braucht jede Ausgabe einen Beleg. Mit `Anzeigen` springst du in die Ausgabenliste, die dann nur noch die Ausgaben ohne Beleg zeigt (Filter «Nur ohne Beleg»). Tippe auf den Filter, um wieder alle Ausgaben zu sehen.
+
+## Abrechnung erstellen
+
+Sind die Ausgaben erfasst, erstellt der chuchipirat daraus mit ein paar Klicks eine fertige Abrechnung als PDF: mit allen Ausgaben, den Summen, den Angaben für die Rückerstattung und den Belegen im Anhang. Das PDF kannst du der Lagerleitung oder der Kasse schicken oder ausdrucken. Du kannst es beliebig oft neu erstellen, gespeichert oder abgeschlossen wird dabei nichts.
+
+1. Klicke oben in der Abrechnung auf `Exportieren` und wähle **Abrechnung erstellen (PDF)**. Der Knopf ist aktiv, sobald es mindestens eine Ausgabe gibt.
+2. Wähle unter **Für wen?** eine Person oder **Alle Personen** (siehe unten).
+3. Wähle den **Aufbau**:
+   - **Eine Tabelle**: Alle Ausgaben einer Person stehen in einer Tabelle, das Budget steht in jeder Zeile.
+   - **Pro Budget**: Die Ausgaben sind nach Budget gruppiert, jedes Budget mit Zwischensumme.
+4. Schalte bei Bedarf **Kommentare anzeigen** ein. Der Kommentar einer Ausgabe steht dann klein unter ihrer Bezeichnung.
+5. Fehlen bei Ausgaben noch Belege, kannst du **Leerseiten für fehlende Belege einfügen** (siehe unten).
+6. Prüfe unter **Rückerstattung an** die Adresse und die IBAN (siehe unten).
+7. Klicke auf `Erstellen`. Der chuchipirat lädt zuerst die Belege, du siehst dabei den Fortschritt, z.B. «Belege werden geladen (7 von 23)». Danach wird das PDF heruntergeladen.
+
+![Dialog Abrechnung erstellen](/docs/event/images/expensetracking_report_dialog.png)
+
+### Für wen?
+
+- **Eine Person**: Die Abrechnung enthält nur die Ausgaben dieser Person und ihre Belege, zum Beispiel für deine eigene Spesenabrechnung. Vorausgewählt bist du selbst, falls du Ausgaben hast.
+- **Alle Personen**: Die Gesamtabrechnung der Küche für die Kasse, mit einem Block pro Person. Ausgaben mit «Keine Rückerstattung nötig» stehen am Schluss in einem eigenen Block «Ohne Rückerstattung».
+
+### Rückerstattung an
+
+Damit die Kasse weiss, wohin das Geld geht, stehen im PDF die Adresse und die IBAN der Person.
+
+- **Deine eigene Abrechnung**: Hast du deine Angaben in deinem [Profil]({% link docs/user/profile.md %}#zahlungsangaben) {::comment}[[profile]]{:/comment} hinterlegt, sind sie schon ausgefüllt. Änderst du etwas oder hast du noch nichts hinterlegt, kannst du die Angaben mit **Angaben in meinem Profil speichern** gleich für das nächste Mal übernehmen. Das geht erst, wenn Strasse, PLZ, Ort und eine gültige IBAN ausgefüllt sind.
+- **Eine andere Person**: Du kannst ihre Angaben eintippen. Sie landen nur im PDF und werden nirgends gespeichert.
+- **Alle Personen**: Das Formular gilt für deinen eigenen Teil der Abrechnung.
+
+Keines der Felder ist Pflicht. Fehlt etwas, steht im PDF bei dieser Person ein grauer Kasten mit Linien und Kästchen für die IBAN, den sie von Hand ausfüllen kann. Eine eingetippte IBAN muss aber gültig sein, sonst lässt sich die Abrechnung nicht erstellen.
+
+{: .note }
+Bankdaten anderer Personen sieht der chuchipirat nicht, auch wenn sie in ihrem Profil hinterlegt sind. Bei «Alle Personen» bekommen deshalb alle ausser dir den Kasten zum Ausfüllen.
+
+### Was im PDF steht
+
+- **Kopf**: Name des Anlasses und drei Kennzahlen. Bei «Alle Personen» sind das das Gesamttotal, der zurückzuerstattende Betrag und die Ausgaben ohne Rückerstattung. Bei einer Person sind es die Anzahl Ausgaben, der zurückzuerstattende Betrag und die Budgets.
+- **Ein Block pro Person**: Name und Betrag, darunter Adresse und IBAN oder der Kasten zum Ausfüllen, danach die Ausgaben.
+- **Beträge pro Währung**: Habt ihr in mehreren Währungen bezahlt, stehen die Summen pro Währung untereinander. Umgerechnet wird nie.
+- **Spalten «Nr.» und «Beleg»**: Jede Ausgabe mit Beleg hat eine Nummer. In der Spalte «Beleg» steht, auf welcher Seite des PDFs der Beleg liegt, z.B. «S. 5».
+- **Belege im Anhang**: Jeder Beleg beginnt auf einer neuen Seite. Oben stehen Nummer, Bezeichnung, Datum, Budget, Person und Betrag, so ist eine ausgedruckte Seite auch für sich verständlich. Fotos und PDF-Belege werden auf die Seite eingepasst, mehrseitige PDF-Belege behalten alle Seiten.
+
+![Erste Seite einer Abrechnung mit Kennzahlen und einem Personenblock](/docs/event/images/expensetracking_report_pdf.png)
+
+{: .important }
+Die Nummern gelten nur für das jeweilige PDF. Erstellst du die Abrechnung nach einer Änderung neu, können sich Nummern und Seiten verschieben. Gib deshalb immer das neueste PDF ab.
+
+{: .highlight }
+Mit vielen Handyfotos wird das PDF gross. Am Computer erstellt, ist es meist nur etwa halb so gross wie auf dem Handy. Willst du es per E-Mail verschicken, erstelle es deshalb besser am Computer.
+
+### Leerseiten für Papierquittungen
+
+Viele Quittungen gibt es nur auf Papier. Ist **Leerseiten für fehlende Belege einfügen** eingeschaltet (das ist der Standard), bekommt jede Ausgabe ohne Beleg ebenfalls eine Nummer und im Anhang eine eigene Seite mit einem Feld «Beleg hier aufkleben». Drucke das PDF aus und klebe die Quittung auf die passende Seite. Die Nummer in der Tabelle stimmt dann mit der Seite überein.
+
+Schaltest du die Leerseiten aus, steht bei Ausgaben ohne Beleg in der Spalte «Nr.» ein «–» und die Spalte «Beleg» bleibt leer.
+
+{: .highlight }
+Welche Ausgaben noch keinen Beleg haben, siehst du in der [Auswertung](#fehlende-belege). Am einfachsten lädst du die Belege vor dem Erstellen noch hoch.
+
+### Wenn ein Beleg nicht geladen werden kann
+
+Lässt sich ein Beleg nicht laden, zum Beispiel weil die Verbindung abbricht oder ein PDF mit einem Passwort geschützt ist, wird die Abrechnung trotzdem erstellt. An der Stelle des Belegs steht dann eine Seite «Beleg konnte nicht geladen werden», und nach dem Download erscheint ein Hinweis mit der Nummer des Belegs. Drucke den Beleg in diesem Fall aus und klebe ihn auf die Seite, oder reiche ihn separat ein.
+
+## Ausgaben exportieren
+
+Brauchst du die Ausgaben in Excel oder will eure Kasse die Belege als einzelne Dateien statt in einem PDF, kannst du sie exportieren. Klicke oben in der Abrechnung auf `Exportieren` und wähle:
+
+- **Ausgaben als CSV**: Eine Tabelle mit allen Ausgaben des Anlasses, die du mit Excel, Numbers oder LibreOffice öffnen kannst.
+- **Ausgaben mit Belegen (ZIP)**: Eine ZIP-Datei (komprimierter Ordner) mit derselben Tabelle und allen Belegen als Originaldateien. Ohne einen einzigen Beleg ist dieser Eintrag ausgegraut und zeigt «Keine Belege vorhanden».
+
+Die Dateien heissen nach deinem Anlass, z.B. «Ausgaben Sommerlager.csv» bzw. «Ausgaben Sommerlager.zip». Wie beim PDF wird nichts gespeichert, du kannst beliebig oft neu exportieren.
+
+### Was in der Tabelle steht
+
+Die Tabelle enthält immer **alle** Ausgaben des Anlasses, eine pro Zeile, mit diesen Spalten:
+
+| Spalte | Inhalt |
+|--------|--------|
+| Belegnummer | Nummer des Belegs, leer bei Ausgaben ohne Beleg |
+| Datum | z.B. 14.07.2026 |
+| Betrag | Mit Punkt als Dezimalzeichen, z.B. 125.50 |
+| Währung | z.B. CHF |
+| Budget | Name des Budgets |
+| Zahlende Instanz | Wer bezahlt hat |
+| Bezeichnung | z.B. Grosseinkauf Migros |
+| Kommentar | Falls erfasst |
+| Belegdatei | Name der Belegdatei im Ordner «Belege»; nur im ZIP ausgefüllt |
+
+Die Reihenfolge und die Belegnummern sind dieselben wie in der Abrechnung (PDF) mit **Alle Personen**, Aufbau **Eine Tabelle** und **ohne** Leerseiten. Erstellst du das PDF mit diesen Einstellungen, findest du jeden Beleg in Tabelle, ZIP und PDF unter derselben Nummer. Bei anderen Einstellungen nummeriert das PDF anders.
+
+{: .note }
+Excel mit deutschen Einstellungen (Deutschland, Österreich) erwartet ein Komma als Dezimalzeichen und zeigt Beträge wie 125.50 deshalb als Text oder Datum an. Ersetze in diesem Fall in der Spalte «Betrag» den Punkt durch ein Komma (`Suchen und Ersetzen`). Mit Schweizer Einstellungen passt es ohne Anpassung.
+
+### Was im ZIP steckt
+
+- Die Tabelle als CSV-Datei, wie oben beschrieben.
+- Ein Ordner **Belege** mit allen Belegen in Originalgrösse, also Fotos und PDFs genau so, wie sie hochgeladen wurden. Jede Datei beginnt mit ihrer Belegnummer, z.B. «001 Grosseinkauf Migros.jpg». So sind die Dateien gleich sortiert wie die Tabelle.
+
+Während das ZIP erstellt wird, siehst du den Fortschritt, z.B. «Belege werden geladen (7 von 23)». Danach wird die Datei heruntergeladen. Auf dem Handy findest du sie je nach Gerät unter «Dateien» bzw. «Downloads».
+
+{: .highlight }
+Mit vielen Handyfotos wird das ZIP schnell gross, weil die Belege in Originalgrösse drin sind. Erstelle es deshalb besser am Computer, das Handy kann dabei an seine Grenzen kommen.
+
+### Wenn ein Beleg nicht ins ZIP kommt
+
+Lässt sich ein Beleg nicht laden, zum Beispiel weil die Verbindung abbricht, wird das ZIP trotzdem erstellt. Der Beleg fehlt dann im Ordner, in der Tabelle steht in seiner Spalte «Belegdatei» «Beleg konnte nicht geladen werden», und nach dem Download erscheint ein Hinweis mit seiner Nummer. Versuche es in diesem Fall nochmals, oder reiche den Beleg separat ein.
+
+## Wie lange bleiben Belege gespeichert?
+
+Belege bleiben **ein Jahr nach Anlassende** gespeichert, danach werden sie automatisch und endgültig gelöscht. Sie lassen sich nicht wiederherstellen. Die Ausgaben selbst bleiben erhalten, nur der Beleg fehlt dann.
+
+**30 Tage vorher** bekommst du eine E-Mail mit dem Löschdatum, der Anzahl Belege und einem Link zur Abrechnung. Die E-Mail geht an:
+
+- **die Personen, die bezahlt haben**, wenn alle Belege zu Ausgaben von Personen aus der aktuellen Küchencrew gehören;
+- **die ganze Küchencrew**, wenn mindestens ein Beleg zu einer Ausgabe mit «Neue Person erfassen» oder «Keine Rückerstattung nötig» gehört oder die Person nicht mehr in der Küchencrew ist.
+
+Brauchst du die Belege länger, zum Beispiel für die Kasse oder die Revision? Dann sichere sie vor dem Löschdatum: Erstelle die [Abrechnung als PDF](#abrechnung-erstellen) oder [exportiere alle Belege als ZIP](#ausgaben-exportieren). Brauchst du sie nicht mehr, musst du nichts tun.
+
+{: .note }
+Verschiebt ihr das Enddatum des Anlasses, verschiebt sich auch das Löschdatum.

@@ -55,7 +55,7 @@ Klicke auf `Konsistenzcheck`, um den Menüplan zu prüfen. Der chuchipirat beheb
 
 ## Anlass löschen
 
-Über `Anlass löschen` kannst du den Anlass komplett entfernen. Dabei werden alle verbundenen Daten gelöscht (Menüplan, Einkaufs- und Materialliste, anlassspezifische Rezeptvarianten).
+Über `Anlass löschen` kannst du den Anlass komplett entfernen. Dabei werden alle verbundenen Daten gelöscht (Menüplan, Einkaufs- und Materialliste, anlassspezifische Rezeptvarianten sowie die Abrechnung mit allen Ausgaben und Belegen).
 
 {: .warning }
 Gelöschte Anlässe können nicht wiederhergestellt werden.
