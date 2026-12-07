@@ -28,8 +28,31 @@ require 'capybara/session'
 require 'rack/test'
 require 'axe-rspec'
 require 'axe-capybara'
+require 'capybara/selenium/driver'
+require 'capybara/selenium/driver_specializations/chrome_driver'
 
 require_relative 'support/jekyll'
+
+# Workaround für Capybara 3.40 mit Chrome >= 158.
+#
+# Capybara ruft beim Session-Reset `Storage.clearDataForOrigin` mit origin "*" auf; Chrome 158
+# lehnt das als ungültige URL ab, wodurch jeder Test im After-Hook scheitert. Da die Specs nur
+# lesend eine einzige lokale Origin prüfen, ist das Überspringen dieses Aufrufs unkritisch.
+# Entfernen, sobald Capybara das behebt.
+module ChromeWildcardStorageClearWorkaround
+  # Führt einen CDP-Befehl aus und ignoriert nur den von Chrome abgelehnten Wildcard-Storage-Reset.
+  #
+  # @param cmd [String] Name des CDP-Befehls.
+  # @param params [Hash] Parameter des CDP-Befehls.
+  # @return [Object, nil] Ergebnis des Befehls bzw. nil, wenn der Wildcard-Reset übersprungen wurde.
+  # @raise [Selenium::WebDriver::Error::InvalidArgumentError] Für alle anderen ungültigen Aufrufe.
+  def execute_cdp(cmd, params = {})
+    super
+  rescue Selenium::WebDriver::Error::InvalidArgumentError
+    raise unless cmd == 'Storage.clearDataForOrigin' && params[:origin] == '*'
+  end
+end
+Capybara::Selenium::Driver::ChromeDriver.prepend(ChromeWildcardStorageClearWorkaround)
 
 # Used to set the path for a local webserver.
 # Update this if you move this file.
