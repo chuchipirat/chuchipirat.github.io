@@ -22,6 +22,32 @@ permalink: release_notes
 
 Hier findest du alle Änderungen am chuchipirat. Die neueste Version steht zuoberst.
 
+## 2.1.1 — 07.12.2026
+
+Dieses Release behebt einige Fehler beim Erstellen von Anlässen und beim gemeinsamen Arbeiten an Listen und an der Abrechnung.
+
+### Bugs
+
+**Anlässe**
+
+- Hast du beim Erstellen eines Anlasses ein Datum von Hand eingetippt, das unvollständig oder ungültig war, scheiterte das Speichern erst ganz am Ende. Jetzt zeigt das Feld sofort «Von-Datum ist ungültig» bzw. «Bis-Datum ist ungültig».
+- Ein Titelbild, das der Browser nicht lesen kann, wird schon bei der Auswahl abgelehnt. Bisher brach es erst beim Speichern den neuen Anlass ab.
+
+**Abrechnung**
+
+- Hat eine andere Köch\*in ein Budget gelöscht, während du eine Ausgabe dafür erfasst hast, erscheint jetzt ein verständlicher Hinweis statt einer englischen Fehlermeldung.
+
+**Materialliste**
+
+- Hat eine andere Köch\*in eine Liste gelöscht, während du sie bearbeitet hast, erscheint keine Fehlermeldung mehr.
+
+### Verbesserungen
+
+**Allgemein**
+
+- Nach einem längeren Verbindungsunterbruch verbindet sich die Live-Aktualisierung wieder von selbst. Ein Klick auf «Erneut versuchen» ist nicht mehr nötig.
+- Sicherheitsupdates für die Bausteine, auf denen der chuchipirat läuft.
+
 ## 2.1.0 — 07.12.2026
 
 Mit diesem Release bekommt der chuchipirat eine Abrechnung: Budgets, Ausgaben und Belege eures Anlasses an einem Ort, bis zur fertigen Abrechnung für die Kasse.
