@@ -21,11 +21,12 @@ Der [chuchipirat](https://chuchipirat.ch) unterstützt dich bei der Planung, Dur
 
 ## Häufige Themen
 
-| | |
-|:--|:--|
-| [Anlass erstellen]({% link docs/event/event_create.md %}) | [Menüplan planen]({% link docs/event/menueplan.md %}) |
-| [Rezept anlegen/ändern]({% link docs/recipe/recipe_create_change.md %}) | [Einkaufsliste generieren]({% link docs/event/shoppinglist.md %}) |
-| [Mengenberechnung einrichten]({% link docs/event/groupconfiguration.md %}) | [Rezept veröffentlichen]({% link docs/recipe/recipe_publish.md %}) |
+- [Anlass erstellen]({% link docs/event/event_create.md %})
+- [Menüplan planen]({% link docs/event/menueplan.md %})
+- [Rezept anlegen/ändern]({% link docs/recipe/recipe_create_change.md %})
+- [Einkaufsliste generieren]({% link docs/event/shoppinglist.md %})
+- [Mengenberechnung einrichten]({% link docs/event/groupconfiguration.md %})
+- [Rezept veröffentlichen]({% link docs/recipe/recipe_publish.md %})
 
 {::comment}[[event_create]][[menueplan]][[recipe_create_change]][[shoppinglist]][[groupconfiguration]][[recipe_publish]]{:/comment}
 
