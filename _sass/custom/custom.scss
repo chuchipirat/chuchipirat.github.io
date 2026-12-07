@@ -34,7 +34,9 @@
   border-top: $border $border-color;
   text-align: center;
   font-size: 0.85em;
-  color: $grey-dk-000;
+
+  // $grey-dk-000 erreicht auf Weiss nur 3:1 (WCAG verlangt 4.5:1); die Fliesstextfarbe passt in beiden Farbschemata.
+  color: $body-text-color;
 }
 
 .page-feedback-buttons {
@@ -67,6 +69,14 @@ $image-border-color: darken($border-color, 18%);
 
 @if lightness($body-background-color) < 50% {
   $image-border-color: lighten($border-color, 8%);
+}
+
+// Titel der «Wichtig»-Callouts mit eigenem Titel ({: .important-title }): $yellow-300 auf hellgelbem Grund
+// erreicht nur ~1.9:1 Kontrast. Im dunklen Schema invertiert das Theme die Farben, darum nur im hellen Schema.
+@if lightness($body-background-color) >= 50% {
+  blockquote.important-title > p:first-child {
+    color: darken($yellow-300, 20%);
+  }
 }
 
 // Bilder werden nie vergrössert und zentriert, wenn sie schmaler als die Spalte sind.

@@ -13,6 +13,8 @@ parent: Stammdaten
 
 Produkte sind der Grundbaustein eines jeden Rezeptes. Ein Produkt stellt immer ein Lebensmittel dar und hat verschiedene Eigenschaften, die den gesamten Planungsprozess unterstützen.
 
+## Eigenschaften eines Produkts
+
 ### Abteilung
 
 Die Abteilung bezieht sich auf den Ort, an dem du dieses Produkt im Laden findest. Anhand dieser Information wird die [Einkaufsliste]({% link docs/event/shoppinglist.md %}) sortiert.
