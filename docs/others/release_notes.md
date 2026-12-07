@@ -22,7 +22,7 @@ permalink: release_notes
 
 Hier findest du alle Änderungen am chuchipirat. Die neueste Version steht zuoberst.
 
-## 2.1.0 — xx.11.2026
+## 2.1.0 — 07.12.2026
 
 Mit diesem Release bekommt der chuchipirat eine Abrechnung: Budgets, Ausgaben und Belege eures Anlasses an einem Ort, bis zur fertigen Abrechnung für die Kasse.
 
@@ -37,11 +37,22 @@ Mit diesem Release bekommt der chuchipirat eine Abrechnung: Budgets, Ausgaben un
 - **Belege werden ein Jahr nach Anlassende gelöscht:** 30 Tage vorher bekommt ihr eine E-Mail, damit ihr sie vorher sichern könnt. Die Ausgaben selbst bleiben erhalten.
 - Die Abrechnung wird mit einer Spende für den Anlass freigeschaltet. Vorher zeigt eine Vorschau, was euch erwartet.
 
+### Bugs
+
+**Einkaufsliste**
+
+- Wenn du selbst einen Artikel abgehakt hast, leuchtete er manchmal auf, als hätte ihn jemand anderes geändert, auch noch bei der nächsten Änderung einer anderen Köch\*in. Jetzt leuchten nur noch Änderungen der anderen auf.
+
+**Einkaufsliste, Materialliste und Verwendete Rezepte**
+
+- Wenn du nach dem Erstellen einer Liste ein Rezept daraus angepasst hast (z.B. eine Zutat ergänzt), fehlte der Hinweis, dass die Liste nicht mehr aktuell ist. Jetzt warnen die Listen auch bei geänderten Rezepten, nicht nur bei Änderungen am Menüplan.
+
 ### Verbesserungen
 
 **Allgemein**
 
 - Bestätigungen zum Löschen sind rot markiert, und der Fokus liegt auf «Abbrechen». So löschst du nichts mehr aus Versehen mit Enter.
+- Technische Grundlagen aktualisiert: Wir haben alle Bausteine, auf denen der chuchipirat läuft, auf den neuesten Stand gebracht. Für dich sieht alles aus wie bisher, aber der chuchipirat bleibt so sicher und lässt sich weiterentwickeln.
 
 **Anlässe**
 

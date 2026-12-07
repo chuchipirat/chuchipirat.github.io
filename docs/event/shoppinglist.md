@@ -83,7 +83,7 @@ Damit die Live-Synchronisation funktioniert, müssen alle Geräte mit dem Intern
 
 ## Liste aktualisieren
 
-Wenn du nach der Erstellung etwas am Menüplan änderst, warnt dich der chuchipirat, dass die Einkaufsliste nicht mehr aktuell ist.
+Wenn du nach der Erstellung etwas am Menüplan oder an einem Rezept aus der Liste änderst (z.B. eine Zutat ergänzt), warnt dich der chuchipirat, dass die Einkaufsliste nicht mehr aktuell ist.
 
 ![Warnung, dass Einkaufsliste aktualisiert werden muss](/docs/event/images/shoppingList_refresh_needed.png)
 

@@ -64,7 +64,7 @@ Du kannst jederzeit weitere Materialien von Hand zur Liste hinzufügen — unabh
 
 ## Liste aktualisieren
 
-Wenn du nach der Erstellung etwas am Menüplan änderst, warnt dich der chuchipirat, dass die Materialliste nicht mehr aktuell ist. Klicke auf `Aktualisieren`, um die Liste neu zu berechnen. Falls du manuell hinzugefügte Materialien hast, wirst du gefragt, ob diese behalten oder entfernt werden sollen.
+Wenn du nach der Erstellung etwas am Menüplan oder an einem Rezept aus der Liste änderst, warnt dich der chuchipirat, dass die Materialliste nicht mehr aktuell ist. Klicke auf `Aktualisieren`, um die Liste neu zu berechnen. Falls du manuell hinzugefügte Materialien hast, wirst du gefragt, ob diese behalten oder entfernt werden sollen.
 
 ## Positionen ändern / löschen
 

@@ -36,7 +36,7 @@ Die Rezepte werden anhand der zugeordneten Portionen skaliert und in chronologis
 
 ## Liste aktualisieren
 
-Wenn du nach der Erstellung etwas am Menüplan änderst, warnt dich der chuchipirat, dass die Rezeptliste nicht mehr aktuell ist.
+Wenn du nach der Erstellung etwas am Menüplan oder an einem Rezept aus der Liste änderst, warnt dich der chuchipirat, dass die Rezeptliste nicht mehr aktuell ist.
 
 ![Warnung Aktualisierung nötig](/docs/event/images/usedRecipes_refresh_needed.png)
 
