@@ -22,6 +22,10 @@ permalink: release_notes
 
 Hier findest du alle Änderungen am chuchipirat. Die neueste Version steht zuoberst.
 
+## 2.1.2 — 08.12.2026
+
+Dieses Release enthält Sicherheitsupdates. Für dich ändert sich nichts.
+
 ## 2.1.1 — 07.12.2026
 
 Dieses Release behebt einige Fehler beim Erstellen von Anlässen und beim gemeinsamen Arbeiten an Listen und an der Abrechnung.
